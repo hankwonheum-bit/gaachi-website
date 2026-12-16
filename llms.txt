@@ -4,8 +4,9 @@
 
 ## 감정평가 사례
 
+- [서울 강남구 논현동 토지 자산재평가 감정평가 사례](https://gaachi.co.kr/cases/gangnam-nonhyeondong-toji-jaepyeongga-2024): 서울특별시 강남구 논현동 소재 제3종일반주거지역 상업용 토지 316.2㎡의 자산재평가(재무보고) 목적 감정평가 사례.
+- [감정평가 사례 모음](https://gaachi.co.kr/cases/): ㈜감정평가법인 가치앤같이가 수행한 감정평가 사례 54건의 목록입니다.
 - [충북 충주시 대소원면 토지 자산재평가 감정평가 사례](https://gaachi.co.kr/cases/chungju-daesowonmyeon-toji-jaepyeongga-2023): 충청북도 충주시 대소원면 소재 일반공업지역 공업용 토지 10,308.3㎡의 자산재평가(재무보고) 목적 감정평가 사례.
-- [감정평가 사례 모음](https://gaachi.co.kr/cases/): ㈜감정평가법인 가치앤같이가 수행한 감정평가 사례 53건의 목록입니다.
 - [경남 김해시 진례면 공장 토지·건물 자산재평가 감정평가 사례](https://gaachi.co.kr/cases/gimhae-jinryemyeon-gongjang-jaepyeongga-2025): ㈜감정평가법인 가치앤같이가 수행한 경상남도 김해시 진례면 일반공업지역 공장용 토지 5,123.7㎡와 그 지상 공장 건물(연면적 4,101.5㎡)의 자산재평가 감정평가 사례입니다.
 - [서울 성동구 성수동2가 근린생활시설 시가참고 감정평가 사례](https://gaachi.co.kr/cases/seongdong-seongsudong2ga-geunsaeng-sigacham-2025): 서울 성동구 성수동2가 근린생활시설 1개 호(전유면적 100.84㎡)의 일반거래(시가참고) 목적 감정평가 사례입니다.
 - [서울 강남구 청담동 다가구주택 증여 감정평가 사례](https://gaachi.co.kr/cases/gangnam-cheongdamdong-dagagu-jeungyeo-2026): 서울특별시 강남구 청담동 토지 317㎡·건물 701.74㎡(다가구주택·근린생활시설)를 증여재산 신고를 위한 일반거래(세무서제출용) 목적으로 감정평가한 사례.
@@ -89,4 +90,4 @@
 
 - 전체 페이지 목록: https://gaachi.co.kr/sitemap.xml
 - 신규 사례 RSS 피드: https://gaachi.co.kr/feed.xml
-- 최종 갱신: 2026-12-15 (tools/make_llms_txt_v1.py 로 자동 생성)
+- 최종 갱신: 2026-12-16 (tools/make_llms_txt_v1.py 로 자동 생성)

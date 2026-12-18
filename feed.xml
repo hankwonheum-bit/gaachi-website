@@ -6,10 +6,17 @@
     <description>㈜감정평가법인 가치앤같이가 실제로 수행한 감정평가 사례. 상속재산 감정평가, 증여세 감정평가, 세무서 제출용 시가인정액, 취득세 시가인정액, 법원 촉탁·담보·보상 평가 등 목적별 실무 사례를 공개합니다.</description>
     <language>ko</language>
     <atom:link href="https://gaachi.co.kr/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0900</lastBuildDate>
     <generator>tools/make_feed_v1.py</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>1440</ttl>
+    <item>
+      <title>대구 서구 비산동 토지 자산재평가 감정평가 사례 — 가치앤같이 감정평가법인</title>
+      <link>https://gaachi.co.kr/cases/daegu-seogu-bisandong-toji-jaepyeongga-2025</link>
+      <guid isPermaLink="true">https://gaachi.co.kr/cases/daegu-seogu-bisandong-toji-jaepyeongga-2025</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+      <description><![CDATA[대구광역시 서구 비산동 소재 일반공업지역 공업용 토지 662㎡의 자산재평가(재무보고) 목적 감정평가 사례. 기준시점 2025년, 기준가치는 「일반기업회계기준」의 공정가치이며 「감정평가에 관한 규칙」 제14조 공시지가기준법을 적용해 감정평가액 1,595,420,000원으로 결정하였습니다. ㈜감정평가법인 가치앤같이.]]></description>
+    </item>
     <item>
       <title>서울 강남구 역삼동 토지 자산재평가 감정평가 사례 — 가치앤같이 감정평가법인</title>
       <link>https://gaachi.co.kr/cases/gangnam-yeoksamdong-toji-jaepyeongga-2024</link>
